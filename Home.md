@@ -1,4 +1,5 @@
 <!-- omit in toc -->
+
 # Go Foundations
 
 - [**1. Introduction**](#1-introduction)
